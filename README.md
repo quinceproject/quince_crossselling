@@ -32,6 +32,11 @@ category and the best sellers, and leaves out what cannot be ordered.
 - **Closer to free delivery.** While the cart is below the free delivery threshold
   (Shipping → Preferences), the cheapest products that close the gap come first, and a
   line under the heading says how much is missing.
+- **Spare parts and set items.** Two lists of product references in the product form,
+  right under Related products. The product page shows the spare parts of a product,
+  the products a part fits, the items of a set and the sets an item belongs to. A set
+  stays an ordinary product with its own stock and price, not a pack. The lists are
+  read and written through the native product Admin API, see [API.md](API.md).
 - **Per place settings.** Number of products (1 to 20) and an optional heading in every
   language. On the product page the position of the section, its number of products and
   its arrows are set in the Quince Engine product page screen.
