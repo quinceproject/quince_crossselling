@@ -4,6 +4,15 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.4] - 2026-12-07
+
+### Changed
+
+- **Cart drawer, "You may also need"**: the name and the price are separate elements, so
+  the theme can keep the name to two lines and put the price in one row with the "Add"
+  button, which now has a "+" like on the cart page. The new look comes with the
+  Quince theme 0.1.71.
+
 ## [0.3.3] - 2026-12-07
 
 ### Changed

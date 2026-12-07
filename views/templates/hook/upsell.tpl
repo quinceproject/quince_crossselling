@@ -27,13 +27,14 @@
              alt="" width="125" height="125" loading="lazy" decoding="async">
       </span>
 
-      <span class="q-upsell__name">
-        {$qcsProdukt.name}
-        {if $qcsProdukt.show_price}<span class="q-upsell__price">{$qcsProdukt.price}</span>{/if}
-      </span>
+      {* Nazwa i cena osobno: nazwa ma najwyżej dwa wiersze, a cena stoi
+         pod nią w jednym wierszu z przyciskiem (układ w upsell.css). *}
+      <span class="q-upsell__name">{$qcsProdukt.name}</span>
+      {if $qcsProdukt.show_price}<span class="q-upsell__price">{$qcsProdukt.price}</span>{/if}
 
       {if $qcsProdukt.add_to_cart_url}
         <button class="q-btn q-btn--secondary q-btn--sm" type="submit" data-button-action="add-to-cart">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2"/></svg>
           {l s='Add' d='Shop.Theme.Actions'}
         </button>
       {/if}
