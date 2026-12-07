@@ -4,6 +4,14 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.3] - 2026-12-07
+
+### Changed
+
+- **Cart page, "You may also need"**: the "Add" button is the small one, as in the
+  cart drawer. The new layout of the list (cards in two columns) comes with the Quince
+  theme 0.1.70.
+
 ## [0.3.2] - 2026-11-27
 
 ### Fixed
