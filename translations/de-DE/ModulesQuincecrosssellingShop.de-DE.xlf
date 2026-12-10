@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="ModulesQuincecrosssellingShop">
+    <body>
+
+      <!-- Tytuł sekcji, gdy sklep nie wpisał własnego -->
+      <trans-unit id="quince.crossselling.sklep.tytul">
+        <source>You might also need</source>
+        <target>Das könnten Sie auch brauchen</target>
+      </trans-unit>
+
+      <!-- Zdanie pod tytułem na stronie koszyka, gdy do progu darmowej dostawy czegoś brakuje -->
+      <trans-unit id="quince.crossselling.sklep.prog">
+        <source>Add %amount% more to get free delivery.</source>
+        <target>Noch %amount% bis zum kostenlosen Versand.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.czesci">
+        <source>Spare parts</source>
+        <target>Ersatzteile</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.pasuje">
+        <source>Fits</source>
+        <target>Passend für</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.elementy">
+        <source>Set items</source>
+        <target>Set-Bestandteile</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.zestawy">
+        <source>In sets</source>
+        <target>In Sets</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

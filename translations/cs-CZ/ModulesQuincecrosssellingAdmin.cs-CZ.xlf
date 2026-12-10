@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="cs-CZ" datatype="plaintext" original="ModulesQuincecrosssellingAdmin">
+    <body>
+
+      <!-- Moduł na liście modułów i w menu -->
+      <trans-unit id="quince.crossselling.nazwa">
+        <source>Quince Cross-selling</source>
+        <target>Quince: cross-selling</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.opis">
+        <source>Products to add on the product page, in the cart and after the order, picked from order history, accessories, category and best sellers. Requires Quince Engine.</source>
+        <target>Produkty k přikoupení na stránce produktu, v košíku a po objednávce, vybrané z historie objednávek, příslušenství, kategorie a nejprodávanějších produktů. Vyžaduje Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.etykieta">
+        <source>Cross-selling</source>
+        <target>Cross-selling</target>
+      </trans-unit>
+
+      <!-- Komunikaty po akcji -->
+      <trans-unit id="quince.crossselling.zapisano">
+        <source>Settings saved.</source>
+        <target>Nastavení uloženo.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.przeliczono">
+        <source>Bought together recalculated from the order history.</source>
+        <target>Společně kupované produkty přepočítány z historie objednávek.</target>
+      </trans-unit>
+
+      <!-- Ekran ustawień -->
+      <trans-unit id="quince.crossselling.wstep">
+        <source>Suggests products to add: under the product, in the cart, in the cart drawer and after the order. Each place has its own settings below.</source>
+        <target>Nabízí produkty k přikoupení: pod produktem, v košíku, v postranním panelu košíku a po objednávce. Každé místo má níže vlastní nastavení.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zapisz">
+        <source>Save changes</source>
+        <target>Uložit změny</target>
+      </trans-unit>
+
+      <!-- Zasady wspólne -->
+      <trans-unit id="quince.crossselling.zasady.tytul">
+        <source>Which products can be suggested</source>
+        <target>Které produkty lze nabízet</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zasady.opis">
+        <source>Rules that apply in every place.</source>
+        <target>Pravidla platná na všech místech.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dokupienia">
+        <source>Only products the customer can add to the cart right away</source>
+        <target>Jen produkty, které zákazník může hned vložit do košíku</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dokupienia.opis">
+        <source>Leaves out products that are out of stock, products with the price on request and products not available for ordering. Products you allow to order without stock still show.</source>
+        <target>Vynechá produkty, které nejsou skladem, produkty s cenou na dotaz a produkty, které nelze objednat. Produkty, které povolujete objednat i bez zásoby, se zobrazují dál.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dostawa">
+        <source>In the cart, suggest products that get the customer to free delivery</source>
+        <target>V košíku nabízet produkty, které zákazníka dostanou k dopravě zdarma</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dostawa.opis">
+        <source>While the cart is below %amount%, the cheapest products that close the gap come first, and a line under the heading says how much is missing.</source>
+        <target>Dokud je košík pod %amount%, mají přednost nejlevnější produkty, které rozdíl dorovnají, a řádek pod nadpisem uvádí, kolik chybí.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dostawa.brak">
+        <source>Your shop has no free delivery threshold set (Shipping → Preferences), so this has no effect for now.</source>
+        <target>Váš obchod nemá nastavenou hranici pro dopravu zdarma (Doprava → Nastavení), takže to zatím nemá žádný účinek.</target>
+      </trans-unit>
+
+      <!-- Kupowane razem -->
+      <trans-unit id="quince.crossselling.pary.tytul">
+        <source>Bought together in past orders</source>
+        <target>Kupováno společně v minulých objednávkách</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.stan">
+        <source>Based on %orders% paid orders: %pairs% pairs of products bought together.</source>
+        <target>Zaplacené objednávky: %orders%, z nich páry společně kupovaných produktů: %pairs%.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.data">
+        <source>Last recalculated in full: %date%.</source>
+        <target>Naposledy úplně přepočítáno: %date%.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.przelicz">
+        <source>Recalculate from order history</source>
+        <target>Přepočítat z historie objednávek</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.opis">
+        <source>Every order that gets paid or cancelled updates this by itself. Recalculate after importing orders straight into the database, for example when moving from another shop.</source>
+        <target>Každá zaplacená nebo zrušená objednávka to aktualizuje sama. Přepočítejte po importu objednávek přímo do databáze, například při přechodu z jiného obchodu.</target>
+      </trans-unit>
+
+      <!-- Miejsca -->
+      <trans-unit id="quince.crossselling.karta">
+        <source>Product page</source>
+        <target>Stránka produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.karta.opis">
+        <source>Whether the section shows, where it stands, what its title is, how many products it has and whether it has arrows is set in</source>
+        <target>Zda se sekce zobrazuje, kde stojí, jaký má nadpis, kolik má produktů a zda má šipky, nastavíte v</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.karta.link">
+        <source>Product page settings</source>
+        <target>nastavení stránky produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.karta.zrodla">
+        <source>Accessories, products from the same category, spare parts and set items have their own sections on the product page. Ticking them here shows the same products twice.</source>
+        <target>Příslušenství, produkty ze stejné kategorie, náhradní díly a položky sady mají na stránce produktu vlastní sekce. Pokud je zaškrtnete zde, zobrazí se stejné produkty dvakrát.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.czesci">
+        <source>Spare parts of the product</source>
+        <target>Náhradní díly produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.pasuje">
+        <source>Products this part fits</source>
+        <target>Produkty, ke kterým tento díl pasuje</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.elementy">
+        <source>Set items</source>
+        <target>Položky sady</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.zestawy">
+        <source>Sets this product is in</source>
+        <target>Sady, ve kterých je tento produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.czesci">
+        <source>Spare parts list</source>
+        <target>Seznam náhradních dílů</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.elementy">
+        <source>Set items list</source>
+        <target>Seznam položek sady</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.czesci.opis">
+        <source>Spare parts of this product, in the order they show on the product page.</source>
+        <target>Náhradní díly tohoto produktu v pořadí, v jakém se zobrazují na stránce produktu.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.elementy.opis">
+        <source>Items of this set, in the order they show on the product page. This does not make the product a pack: its stock and price stay its own.</source>
+        <target>Položky této sady v pořadí, v jakém se zobrazují na stránce produktu. Produkt se tím nestává balíčkem: jeho zásoba a cena zůstávají vlastní.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.nieznane">
+        <source>Item numbers the shop does not have yet: %list%. They stay on the list and show up once those products are added.</source>
+        <target>Čísla položek, která obchod zatím nemá: %list%. Zůstanou v seznamu a zobrazí se, jakmile budou tyto produkty přidány.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.koszyk">
+        <source>Cart page</source>
+        <target>Stránka košíku</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.koszyk.opis">
+        <source>A row of products under the cart, picked for what the customer already has in it.</source>
+        <target>Řada produktů pod košíkem, vybraných podle toho, co v něm zákazník už má.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.szuflada">
+        <source>Cart drawer</source>
+        <target>Postranní panel košíku</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.szuflada.opis">
+        <source>A short list under the products in the cart drawer, with a button to add each one.</source>
+        <target>Krátký seznam pod produkty v postranním panelu košíku s tlačítkem pro přidání každého z nich.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.szuflada.liczba">
+        <source>Each product takes a whole row in the drawer, so keep it short.</source>
+        <target>Každý produkt zabírá v panelu celý řádek, proto seznam udržujte krátký.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.potwierdzenie">
+        <source>Order confirmation</source>
+        <target>Potvrzení objednávky</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.potwierdzenie.opis">
+        <source>A row of products under the order summary, picked for what the customer has just bought.</source>
+        <target>Řada produktů pod souhrnem objednávky, vybraných podle toho, co zákazník právě koupil.</target>
+      </trans-unit>
+
+      <!-- Pola miejsc -->
+      <trans-unit id="quince.crossselling.liczba">
+        <source>Number of products</source>
+        <target>Počet produktů</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.naglowek">
+        <source>Section heading</source>
+        <target>Nadpis sekce</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.naglowek.podpowiedz">
+        <source>You might also need</source>
+        <target>Mohlo by se vám hodit</target>
+      </trans-unit>
+
+      <!-- Źródła -->
+      <trans-unit id="quince.crossselling.zrodla">
+        <source>Where the products come from</source>
+        <target>Odkud brát produkty</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodla.opis">
+        <source>The shop takes products in this order until it has enough. Tick fewer to keep the suggestions closer to the product.</source>
+        <target>Obchod bere produkty v tomto pořadí, dokud jich nemá dost. Zaškrtněte méně zdrojů, aby se nabídky držely blíže produktu.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.akcesoria">
+        <source>Accessories assigned to the product</source>
+        <target>Příslušenství přiřazené k produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.kategoria">
+        <source>Products from the same category</source>
+        <target>Produkty ze stejné kategorie</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.bestsellery">
+        <source>Best sellers of the shop</source>
+        <target>Nejprodávanější produkty obchodu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.crossselling.zly_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostní token, zkuste to prosím znovu.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

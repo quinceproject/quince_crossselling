@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuincecrosssellingShop">
+    <body>
+
+      <!-- Tytuł sekcji, gdy sklep nie wpisał własnego -->
+      <trans-unit id="quince.crossselling.sklep.tytul">
+        <source>You might also need</source>
+        <target>Вам також може знадобитися</target>
+      </trans-unit>
+
+      <!-- Zdanie pod tytułem na stronie koszyka, gdy do progu darmowej dostawy czegoś brakuje -->
+      <trans-unit id="quince.crossselling.sklep.prog">
+        <source>Add %amount% more to get free delivery.</source>
+        <target>До безкоштовної доставки бракує %amount%.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.czesci">
+        <source>Spare parts</source>
+        <target>Запасні частини</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.pasuje">
+        <source>Fits</source>
+        <target>Підходить до</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.elementy">
+        <source>Set items</source>
+        <target>Елементи комплекту</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.lista.zestawy">
+        <source>In sets</source>
+        <target>У комплектах</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
