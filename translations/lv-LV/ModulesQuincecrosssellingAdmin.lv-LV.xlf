@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuincecrosssellingAdmin">
+    <body>
+
+      <!-- Moduł na liście modułów i w menu -->
+      <trans-unit id="quince.crossselling.nazwa">
+        <source>Quince Cross-selling</source>
+        <target>Quince Cross-selling</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.opis">
+        <source>Products to add on the product page, in the cart and after the order, picked from order history, accessories, category and best sellers. Requires Quince Engine.</source>
+        <target>Produkti, ko pievienot produkta lapā, grozā un pēc pasūtījuma, izvēlēti no pasūtījumu vēstures, piederumiem, kategorijas un pārdotākajiem produktiem. Nepieciešams Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.etykieta">
+        <source>Cross-selling</source>
+        <target>Cross-selling</target>
+      </trans-unit>
+
+      <!-- Komunikaty po akcji -->
+      <trans-unit id="quince.crossselling.zapisano">
+        <source>Settings saved.</source>
+        <target>Iestatījumi saglabāti.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.przeliczono">
+        <source>Bought together recalculated from the order history.</source>
+        <target>Kopā pirktie produkti pārrēķināti no pasūtījumu vēstures.</target>
+      </trans-unit>
+
+      <!-- Ekran ustawień -->
+      <trans-unit id="quince.crossselling.wstep">
+        <source>Suggests products to add: under the product, in the cart, in the cart drawer and after the order. Each place has its own settings below.</source>
+        <target>Iesaka produktus, ko pievienot: zem produkta, grozā, groza panelī un pēc pasūtījuma. Katrai vietai tālāk ir savi iestatījumi.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zapisz">
+        <source>Save changes</source>
+        <target>Saglabāt izmaiņas</target>
+      </trans-unit>
+
+      <!-- Zasady wspólne -->
+      <trans-unit id="quince.crossselling.zasady.tytul">
+        <source>Which products can be suggested</source>
+        <target>Kurus produktus var ieteikt</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zasady.opis">
+        <source>Rules that apply in every place.</source>
+        <target>Noteikumi, kas attiecas uz visām vietām.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dokupienia">
+        <source>Only products the customer can add to the cart right away</source>
+        <target>Tikai produkti, ko klients var uzreiz pievienot grozam</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dokupienia.opis">
+        <source>Leaves out products that are out of stock, products with the price on request and products not available for ordering. Products you allow to order without stock still show.</source>
+        <target>Izlaiž produktus, kuru nav noliktavā, produktus ar cenu pēc pieprasījuma un produktus, kas nav pieejami pasūtīšanai. Produkti, kurus atļaujat pasūtīt bez krājuma, joprojām tiek rādīti.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dostawa">
+        <source>In the cart, suggest products that get the customer to free delivery</source>
+        <target>Grozā ieteikt produktus, kas klientam palīdz sasniegt bezmaksas piegādi</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dostawa.opis">
+        <source>While the cart is below %amount%, the cheapest products that close the gap come first, and a line under the heading says how much is missing.</source>
+        <target>Kamēr groza summa ir mazāka par %amount%, vispirms tiek rādīti lētākie produkti, kas aizpilda starpību, un rinda zem virsraksta norāda, cik vēl trūkst.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.dostawa.brak">
+        <source>Your shop has no free delivery threshold set (Shipping → Preferences), so this has no effect for now.</source>
+        <target>Jūsu veikalā nav iestatīts bezmaksas piegādes slieksnis (Piegāde → Preferences), tāpēc pagaidām tam nav ietekmes.</target>
+      </trans-unit>
+
+      <!-- Kupowane razem -->
+      <trans-unit id="quince.crossselling.pary.tytul">
+        <source>Bought together in past orders</source>
+        <target>Iepriekšējos pasūtījumos kopā pirkti</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.stan">
+        <source>Based on %orders% paid orders: %pairs% pairs of products bought together.</source>
+        <target>Pamatojoties uz apmaksātiem pasūtījumiem (%orders%): kopā pirktu produktu pāri (%pairs%).</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.data">
+        <source>Last recalculated in full: %date%.</source>
+        <target>Pēdējā pilnā pārrēķināšana: %date%.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.przelicz">
+        <source>Recalculate from order history</source>
+        <target>Pārrēķināt no pasūtījumu vēstures</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pary.opis">
+        <source>Every order that gets paid or cancelled updates this by itself. Recalculate after importing orders straight into the database, for example when moving from another shop.</source>
+        <target>Katrs pasūtījums, kas tiek apmaksāts vai atcelts, to atjaunina automātiski. Pārrēķiniet pēc pasūtījumu importēšanas tieši datubāzē, piemēram, pārejot no cita veikala.</target>
+      </trans-unit>
+
+      <!-- Miejsca -->
+      <trans-unit id="quince.crossselling.karta">
+        <source>Product page</source>
+        <target>Produkta lapa</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.karta.opis">
+        <source>Whether the section shows, where it stands, what its title is, how many products it has and whether it has arrows is set in</source>
+        <target>Vai sadaļa tiek rādīta, kur tā atrodas, kāds ir tās virsraksts, cik tajā ir produktu un vai tai ir bultiņas, tiek iestatīts šeit:</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.karta.link">
+        <source>Product page settings</source>
+        <target>Produkta lapas iestatījumi</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.karta.zrodla">
+        <source>Accessories, products from the same category, spare parts and set items have their own sections on the product page. Ticking them here shows the same products twice.</source>
+        <target>Piederumiem, tās pašas kategorijas produktiem, rezerves daļām un komplekta sastāvdaļām produkta lapā ir savas sadaļas. Ja tos atzīmēsiet šeit, tie paši produkti tiks rādīti divreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.czesci">
+        <source>Spare parts of the product</source>
+        <target>Produkta rezerves daļas</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.pasuje">
+        <source>Products this part fits</source>
+        <target>Produkti, kuriem šī daļa der</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.elementy">
+        <source>Set items</source>
+        <target>Komplekta sastāvdaļas</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.zestawy">
+        <source>Sets this product is in</source>
+        <target>Komplekti, kuros ir šis produkts</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.czesci">
+        <source>Spare parts list</source>
+        <target>Rezerves daļu saraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.elementy">
+        <source>Set items list</source>
+        <target>Komplekta sastāvdaļu saraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.czesci.opis">
+        <source>Spare parts of this product, in the order they show on the product page.</source>
+        <target>Šī produkta rezerves daļas tādā secībā, kādā tās tiek rādītas produkta lapā.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.elementy.opis">
+        <source>Items of this set, in the order they show on the product page. This does not make the product a pack: its stock and price stay its own.</source>
+        <target>Šī komplekta sastāvdaļas tādā secībā, kādā tās tiek rādītas produkta lapā. Tas nepadara produktu par paku: tā krājums un cena paliek tā paša.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.pole.nieznane">
+        <source>Item numbers the shop does not have yet: %list%. They stay on the list and show up once those products are added.</source>
+        <target>Preču numuri, kuru veikalā vēl nav: %list%. Tie paliek sarakstā un parādīsies, tiklīdz šie produkti tiks pievienoti.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.koszyk">
+        <source>Cart page</source>
+        <target>Groza lapa</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.koszyk.opis">
+        <source>A row of products under the cart, picked for what the customer already has in it.</source>
+        <target>Produktu rinda zem groza, izvēlēta atbilstoši tam, kas klientam jau ir grozā.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.szuflada">
+        <source>Cart drawer</source>
+        <target>Groza panelis</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.szuflada.opis">
+        <source>A short list under the products in the cart drawer, with a button to add each one.</source>
+        <target>Īss saraksts zem produktiem groza panelī ar pogu katra produkta pievienošanai.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.szuflada.liczba">
+        <source>Each product takes a whole row in the drawer, so keep it short.</source>
+        <target>Katrs produkts panelī aizņem visu rindu, tāpēc saglabājiet sarakstu īsu.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.potwierdzenie">
+        <source>Order confirmation</source>
+        <target>Pasūtījuma apstiprinājums</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.potwierdzenie.opis">
+        <source>A row of products under the order summary, picked for what the customer has just bought.</source>
+        <target>Produktu rinda zem pasūtījuma kopsavilkuma, izvēlēta atbilstoši tam, ko klients tikko nopirka.</target>
+      </trans-unit>
+
+      <!-- Pola miejsc -->
+      <trans-unit id="quince.crossselling.liczba">
+        <source>Number of products</source>
+        <target>Produktu skaits</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.naglowek">
+        <source>Section heading</source>
+        <target>Sadaļas virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.naglowek.podpowiedz">
+        <source>You might also need</source>
+        <target>Jums varētu noderēt arī</target>
+      </trans-unit>
+
+      <!-- Źródła -->
+      <trans-unit id="quince.crossselling.zrodla">
+        <source>Where the products come from</source>
+        <target>No kurienes ņemt produktus</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodla.opis">
+        <source>The shop takes products in this order until it has enough. Tick fewer to keep the suggestions closer to the product.</source>
+        <target>Veikals ņem produktus šādā secībā, līdz to ir pietiekami. Atzīmējiet mazāk, lai ieteikumi būtu tuvāki produktam.</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.akcesoria">
+        <source>Accessories assigned to the product</source>
+        <target>Produktam piešķirtie piederumi</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.kategoria">
+        <source>Products from the same category</source>
+        <target>Tās pašas kategorijas produkti</target>
+      </trans-unit>
+      <trans-unit id="quince.crossselling.zrodlo.bestsellery">
+        <source>Best sellers of the shop</source>
+        <target>Veikala pārdotākie produkti</target>
+      </trans-unit>
+
+      <trans-unit id="quince.crossselling.zly_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Nederīgs drošības marķieris, lūdzu, mēģiniet vēlreiz.</target>
+      </trans-unit>
+
+      <!-- Formularz produktu: błąd listy części zamiennych / elementów zestawu (src/Form/ProductListType.php). -->
+      <trans-unit id="quince.crossselling.pole.brak_indeksu">
+        <source>Every product on this list needs a reference (SKU).</source>
+        <target>Katram produktam šajā sarakstā ir nepieciešams artikuls (SKU).</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

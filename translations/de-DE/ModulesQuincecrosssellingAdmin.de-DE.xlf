@@ -212,6 +212,12 @@
         <target>Ungültiges Sicherheitstoken, bitte versuchen Sie es erneut.</target>
       </trans-unit>
 
+      <!-- Formularz produktu: błąd listy części zamiennych / elementów zestawu (src/Form/ProductListType.php). -->
+      <trans-unit id="quince.crossselling.pole.brak_indeksu">
+        <source>Every product on this list needs a reference (SKU).</source>
+        <target>Jedes Produkt auf dieser Liste benötigt eine Artikelnummer (SKU).</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

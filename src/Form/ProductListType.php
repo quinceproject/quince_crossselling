@@ -109,7 +109,13 @@ final class ProductListType extends AbstractType
         $resolver->setDefaults([
             'compound' => true,
             'required' => false,
-            'invalid_message' => 'Every product on this list needs a reference (SKU).',
+            // Symfony szuka tego komunikatu w domenie `validators`, a nie modułu,
+            // więc podajemy go już przetłumaczonego.
+            'invalid_message' => Context::getContext()->getTranslator()->trans(
+                'Every product on this list needs a reference (SKU).',
+                [],
+                'Modules.Quincecrossselling.Admin'
+            ),
         ]);
     }
 }

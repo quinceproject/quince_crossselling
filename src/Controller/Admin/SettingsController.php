@@ -59,7 +59,7 @@ class SettingsController extends QuinceController
                 'freeShippingThreshold' => (float) Configuration::get('PS_SHIPPING_FREE_PRICE'),
                 'currencySign' => (string) $this->getContext()->currency->sign,
                 'pairs' => (new BoughtTogether())->summary(),
-                'layoutTitle' => 'Cross-selling',
+                'layoutTitle' => $this->trans('Cross-selling', self::DOMENA),
                 'layoutTitleDomain' => self::DOMENA,
                 'quinceRoute' => 'quince_crossselling_settings',
                 'quinceNavRoute' => 'quince_crossselling_settings',
